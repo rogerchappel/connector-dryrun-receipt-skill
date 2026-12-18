@@ -11,9 +11,10 @@
     "connector-dryrun-receipt": "bin/connector-dryrun-receipt.js"
   },
   "scripts": {
-    "test": "node --test",
+    "test": "node --test test/index.test.js test/workflow.test.js",
     "check": "node --check bin/connector-dryrun-receipt.js && node --check src/index.js",
-    "smoke": "node bin/connector-dryrun-receipt.js render fixtures/receipt.valid.json --format markdown"
+    "smoke": "node bin/connector-dryrun-receipt.js render fixtures/receipt.valid.json --format markdown",
+    "test:publish": "node --test test/package.test.js"
   },
   "keywords": [
     "agent",
