@@ -28,3 +28,5 @@ jobs:
       - run: npm run test:publish
       - run: npm run smoke
       - run: npm pack --dry-run
+      - name: Run documented validation script
+        run: bash scripts/validate.sh
